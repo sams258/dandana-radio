@@ -458,7 +458,7 @@ The radio home page at `/` lives in `app/(site)/page.tsx` and uses components in
 ### Stream & API
 
 - **Live stream:** `https://c34.radioboss.fm:9019/stream` (timestamp param appended on every play)
-- **RadioBoss API:** `https://c34.radioboss.fm/api/info/1019?key=38D1T98921NV`
+- **RadioBoss API:** `https://c34.radioboss.fm/api/info/1019?key=<RADIOBOSS_API_KEY>`
 - **Poll interval:** 15 000 ms
 
 ### Components (all in `app/components/`)

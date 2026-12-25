@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 const STATION_ID = "1019";
-const API_KEY    = "38D1T98921NV";
+const API_KEY    = process.env.RADIOBOSS_API_KEY ?? "";
 const BASE_URL   = "https://c34.radioboss.fm";
 
 export const dynamic = "force-dynamic";
